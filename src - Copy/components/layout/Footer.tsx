@@ -1,4 +1,5 @@
 import { Phone, Mail, MapPin, ArrowRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 export function Footer() {
   return (
@@ -107,6 +108,7 @@ export function Footer() {
           </p>
           <div className="mt-2 text-gray-500 text-xs flex justify-center gap-4">
              <a href="#privacy" className="hover:text-white transition-colors">Privacy Policy</a>
+             <Link to="/admin" className="hover:text-white transition-colors">Admin DB</Link>
           </div>
         </div>
       </div>
